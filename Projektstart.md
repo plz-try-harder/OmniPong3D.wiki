@@ -1,5 +1,3 @@
-# Projektstart
-
 ## Aufgabenstellung
 
-*Beschreiben Sie hier in 2..3 Sätzen Ihre selbst gewählte Aufgabe: Was wollen Sie entwickeln? Was soll Ihr System leisten?*
+Ziel des Projektes ist es, aus einer von den Dozenten zur Verfügung gestellten 3-rädrigen Omniwheel Plattform ein Fahrzeug aufzubauen, welches sich exakt geradlinig bewegen, sowie um die eigene Achse drehen kann. Es soll sowohl über einen Figurenfahrmodus, als auch über einen Fahrmodus verfügen, in dem es umherfährt und bei drohenden Kollisionen die Fahrtrichtung ändert.    Die Steuerung alller Funktionen soll dabei durch einen Microcontroller erfolgen. 

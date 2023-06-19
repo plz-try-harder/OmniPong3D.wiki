@@ -1,5 +1,3 @@
-## Komponenten
-
 Auf dieser Seite sind alle Hardware-Komponenten aufgelistet und erklärt, die wir für das Fahrzeug verwendet haben.
 
 
@@ -20,6 +18,8 @@ Das Fahrzeugs verfügt an jeder der 3 Ecken über jeweils einen 12-Volt Gleichst
 Die Motoren treiben jeweils ein Getriebe an, die über eine Übersetzung von 1:78 verfügen. 
 
 An die Getriebe ist jeweils ein Omniwheel angeschlossen. Omniwheels haben die Eigenschaft, dass sie sich neben der normalen Laufrichtung eines Rades acuh senkrecht dazu bewegen können. Dies wird durch mehrere Rollen ermöglicht, die senkrecht zur eigentlichen Laufrichtung gelagert sind.
+
+An den Motoren hängen hinten zudem noch jeweils zwei Lichtschranken, die jeweils durch einen Rotor beeinflusst werden können, welcher auf der Achse des Motors sitzt. Die Drehzahl des Rotors entspricht also der des Motors und ist nicht übersetzt. Pro Umdrehung des Motors gibt jede der Lichtschranken einen Impuls aus. Für unsere Umsetzung genügt uns jedoch nur die Information jeweils einer Lichtschranke, weshalb wir die andere nicht mit dem Mikrocontroller verbinden. 
 
 ---
 
@@ -61,6 +61,3 @@ Um das Entwicklungsboard auf dem Chassis zu befestigen, haben wir eine Halterung
 ##### LED
 
 Zum Anzeigen des Zustands verwenden wir eine WS2812-LED, die es uns ermöglicht, mehrere Farben dazustellen und dabei nur einen Timer-Pin zu verwenden.
-
-
-*Listen Sie hier alle Informationen, die zum (Detail-)Entwurf Ihres Systems gehören. Dies schließt zum Beispiel Simulationsmodelle und 3D-Entwürfe ein.*

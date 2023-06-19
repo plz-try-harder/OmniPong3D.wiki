@@ -6,13 +6,13 @@
 
 ## [Projektstart](Projektstart)
 
-## [Projektplanung](Projektplanung)
-
-## Projektdurchführung
+## Projekt-Durchführung
 
 ### [Konzeptphase](Konzeptphase)
 
-### [Entwurfsphase](Entwurfsphase)
+### [Entwurfsphase_Komponenten](Entwurfsphase_Komponenten)
+
+### [Entwurfsphase_Schaltung](Entwurfsphase_Schaltung)
 
 ### [Umsetzungsphase](Umsetzungsphase)
 
